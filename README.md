@@ -1,7 +1,7 @@
 # AI Improvement Inbox: An Engine That Proposes, Humans Approve
 
 > Continuous improvement across 30+ repositories without letting AI change code on its own: an engine reads each project and writes proposals into a single inbox per repository; nothing becomes code until a human approves it, and every decision stays on record.
-> **Source code is private.** This repository documents the process; a live walkthrough is available on request.
+> **Source code is private.** This repository documents the process; a walkthrough with sanitized demo data is available on request.
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-skills_%26_commands-D97757)
 ![Markdown](https://img.shields.io/badge/Markdown-single_inbox-000000?logo=markdown&logoColor=white)
@@ -19,7 +19,7 @@ Agents notice things while they work: a missing test, a slow query, a dependency
 
 - **One inbox per repository.** Every idea, from any session, goes to the same file with a status header: proposed, approved, done, rejected or postponed.
 - **The engine proposes, it never executes.** A scheduled or on-demand run reads the project against its rules (architecture, security, tests, performance) and writes proposals with the reason and the expected effect.
-- **Humans decide.** A decision command walks through open proposals; each one is approved, rejected or postponed by the owner. Approved items become normal tasks with scope, review and the release ledger.
+- **Humans decide.** A decision command walks through open proposals; each one is approved, rejected or postponed by the owner. Approved items become normal tasks with scope, review and the deployment log.
 - **Other tools feed the same inbox.** Confirmed findings from security scans and out-of-scope findings from QA become proposals instead of silent fixes.
 - **Lessons move up.** A lesson that applies to every project is proposed to the shared kit, so the next project starts with it.
 
